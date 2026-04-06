@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f7fa;
+}
+
+.step {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+input, select {
+    margin: 10px;
+    padding: 8px;
+    width: 80%;
+}
+
+button {
+    padding: 8px 15px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+}
